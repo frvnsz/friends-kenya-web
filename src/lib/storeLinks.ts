@@ -13,7 +13,7 @@ export interface StoreLinks {
 export const DEFAULT_STORE_LINKS: StoreLinks = {
   googlePlay: {
     enabled: true,
-    url: 'https://play.google.com/store/apps/details?id=com.friends.app',
+    url: 'https://play.google.com/store/apps/details?id=com.friendskenya.app',
   },
   appStore: {
     enabled: false,
