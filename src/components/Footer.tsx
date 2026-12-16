@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
 import { Logo } from './Logo';
 import { Icon } from './Icon';
+import { StoreButtons, useStoreLinks } from './StoreLinks';
+import { primaryStoreLink } from '../lib/storeLinks';
 
 const productLinks = [
   { label: 'How it works', to: '/#how-it-works' },
   { label: 'Features', to: '/#features' },
   { label: 'Friends Premium', to: '/#premium' },
-  { label: 'Create account', to: '/sign-up' },
-  { label: 'Sign in', to: '/sign-in' },
 ];
 
 const communityLinks = [
@@ -25,6 +25,8 @@ const legalLinks = [
 ];
 
 export function Footer() {
+  const primaryStore = primaryStoreLink(useStoreLinks());
+
   return (
     <footer className="site-footer">
       <div className="container">
@@ -45,15 +47,7 @@ export function Footer() {
               Join a community built for genuine connection in Kenya. Free to join, always
               friendship first.
             </p>
-            <div className="footer-cta__actions">
-              <Link to="/sign-up" className="btn btn--accent">
-                Find your people
-                <Icon name="arrow-right" size={18} />
-              </Link>
-              <Link to="/sign-in" className="btn btn--ghost-light">
-                I already have an account
-              </Link>
-            </div>
+            <StoreButtons tone="dark" size="md" className="footer-cta__actions" />
           </div>
         </div>
 
@@ -83,6 +77,13 @@ export function Footer() {
                   <Link to={link.to}>{link.label}</Link>
                 </li>
               ))}
+              {primaryStore && (
+                <li>
+                  <a href={primaryStore.url} target="_blank" rel="noopener noreferrer">
+                    Get the app
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
 

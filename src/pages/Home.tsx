@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Icon, type IconName } from '../components/Icon';
 import { PhoneMockup, type PhoneScreen } from '../components/PhoneMockup';
 import { Reveal } from '../components/Reveal';
+import { GetAppButton, StoreButtons } from '../components/StoreLinks';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
 
 const featureTabs: {
@@ -202,13 +203,7 @@ export function Home() {
               starting with a wave, never a cold message.
             </p>
             <div className="hero__actions">
-              <Link to="/sign-up" className="btn btn--primary btn--lg">
-                Create your free account
-                <Icon name="arrow-right" size={19} />
-              </Link>
-              <Link to="/sign-in" className="btn btn--outline btn--lg">
-                Sign in
-              </Link>
+              <StoreButtons tone="light" size="lg" />
             </div>
             <ul className="hero__trust">
               <li>
@@ -438,10 +433,7 @@ export function Home() {
               <p>{activeFeature.desc}</p>
             </div>
 
-            <Link to="/sign-up" className="btn btn--accent product__cta">
-              Try Friends free
-              <Icon name="arrow-right" size={18} />
-            </Link>
+            <GetAppButton variant="accent" className="product__cta" />
           </div>
 
           <div className="product__visual">
@@ -487,10 +479,7 @@ export function Home() {
 
           <div className="how__footer">
             <p>Free to join · 18+ only · Made in Kenya</p>
-            <Link to="/sign-up" className="btn btn--primary">
-              Create your free account
-              <Icon name="arrow-right" size={18} />
-            </Link>
+            <GetAppButton variant="primary" />
           </div>
         </div>
       </section>
@@ -646,10 +635,7 @@ export function Home() {
                   <strong>Free plan</strong>
                   <span>10 swipes/day · 1 Super Like/week</span>
                 </div>
-                <Link to="/sign-up" className="btn btn--primary">
-                  Get started in the app
-                  <Icon name="arrow-right" size={17} />
-                </Link>
+                <GetAppButton variant="primary" />
               </div>
               <p className="premium-card__fineprint">
                 Ad-free for Premium members. Prices shown in KES. Google Play subscriptions renew automatically
@@ -753,13 +739,7 @@ export function Home() {
               Real friends, close to you. Join FRIENDS Kenya and start with a wave — not a cold message.
             </p>
             <div className="closing-card__actions">
-              <Link to="/sign-up" className="btn btn--accent btn--lg">
-                Find your people
-                <Icon name="arrow-right" size={19} />
-              </Link>
-              <Link to="/sign-in" className="btn btn--ghost-light btn--lg">
-                Sign in
-              </Link>
+              <StoreButtons tone="dark" size="lg" />
             </div>
             <span className="closing-card__note">Free to join · 18+ only · Made in Kenya</span>
           </Reveal>

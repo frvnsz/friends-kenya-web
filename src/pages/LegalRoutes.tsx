@@ -49,8 +49,9 @@ export function CookiesPage() {
       mailtoSubject="Cookie notice question — FRIENDS Kenya"
       callout={
         <>
-          <strong>No advertising cookies from us:</strong> we use only what the service and sign-in need. Ads shown
-          to free users on the app are delivered through Google AdMob as described in our Privacy Policy.
+          <strong>No cookies on our marketing website:</strong> friendskenya.com is a simple information site with
+          no sign-in and no tracking cookies. Ads shown to free users in the app are delivered through Google AdMob
+          as described in our Privacy Policy.
         </>
       }
     />

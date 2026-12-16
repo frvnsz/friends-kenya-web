@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Logo } from './Logo';
 import { Icon } from './Icon';
+import { GetAppButton, StoreButtons } from './StoreLinks';
 
 const links = [
   { label: 'How it works', to: '/#how-it-works' },
@@ -46,13 +47,7 @@ export function Header() {
         </nav>
 
         <div className="site-header__actions">
-          <NavLink to="/sign-in" className="btn btn--ghost btn--sm">
-            Sign in
-          </NavLink>
-          <Link to="/sign-up" className="btn btn--primary btn--sm">
-            Join free
-            <Icon name="arrow-right" size={16} />
-          </Link>
+          <GetAppButton variant="primary" size="sm" />
           <button
             type="button"
             className="menu-toggle"
@@ -75,13 +70,7 @@ export function Header() {
             </Link>
           ))}
           <div className="mobile-menu__actions">
-            <Link to="/sign-in" className="btn btn--outline btn--full">
-              Sign in
-            </Link>
-            <Link to="/sign-up" className="btn btn--primary btn--full">
-              Create free account
-              <Icon name="arrow-right" size={17} />
-            </Link>
+            <StoreButtons tone="light" stacked />
           </div>
           <p className="mobile-menu__note">Free to join · 18+ only · Made in Kenya</p>
         </nav>

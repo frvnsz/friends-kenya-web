@@ -347,7 +347,7 @@ export const cookieNotice: LegalDoc = {
         'Our marketing website is designed to be privacy-friendly and light:',
       ],
       bullets: [
-        'Essential storage: if you sign in or sign up on this website, Supabase Authentication stores a session token in your browser\'s local storage so you stay signed in and your account can be secured.',
+        'No account sign-in on this website: our marketing website does not offer account sign-up or sign-in, and it does not store cookies, account sessions or similar identifiers in your browser.',
         'No advertising cookies: this website does not set third-party advertising or cross-site tracking cookies.',
         'No third-party analytics scripts: we do not embed third-party analytics or social tracking pixels on this website.',
         'Self-hosted fonts: we serve fonts from our own site rather than loading them from third-party font services.',
@@ -372,7 +372,7 @@ export const cookieNotice: LegalDoc = {
         'Supabase: authentication, database and hosting.',
         'Paystack: payment processing for mobile money and other checkout methods.',
         'Google Play: Android in-app purchases and subscription management.',
-        'Google Sign-In: optional Google authentication.',
+        'Google Sign-In: optional Google authentication in the app.',
         'Google AdMob: advertising for free users.',
         'Expo and Firebase Cloud Messaging: push notification delivery.',
       ],
@@ -381,7 +381,7 @@ export const cookieNotice: LegalDoc = {
       id: 'choices',
       title: '5. Your choices',
       bullets: [
-        'Browser controls: you can block or clear cookies and local storage in your browser settings. Clearing essential storage will sign you out of this website.',
+        'Browser controls: you can block or clear cookies and local storage in your browser settings. Our marketing website does not rely on cookies or browser storage to work.',
         'Device advertising settings: on Android, you can reset or delete your advertising ID and opt out of Ads Personalisation in Google settings.',
         'App permissions: you can manage notifications, location and other permissions in your device settings.',
         'Premium: Friends Premium is ad-free, so Google AdMob ads are not shown to Premium subscribers.',
@@ -392,7 +392,7 @@ export const cookieNotice: LegalDoc = {
       id: 'retention',
       title: '6. Retention',
       bullets: [
-        'Website sign-in session: until you sign out, clear your browser storage, or the session expires.',
+        'Marketing website: we do not set cookies or keep account session data in your browser.',
         'App session data: until you log out or the session expires.',
         'Cached app data: until cleared or the app is uninstalled.',
         'Analytics: aggregated or anonymised after 90 days.',
