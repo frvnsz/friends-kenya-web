@@ -1,0 +1,13 @@
+{
+  "name": "FRIENDS Kenya — Find your people",
+  "short_name": "FRIENDS",
+  "description": "Real friends, close to you. Built for Kenya — friendship first, always.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#0a2426",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
