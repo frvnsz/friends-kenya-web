@@ -52,7 +52,7 @@ export const privacyPolicy: LegalDoc = {
         'Provide the Friends service, including nearby discovery, filtering, waves, matches, chats and notifications.',
         'Verify your eligibility, authenticate you and keep your account secure.',
         'Process payments, activate purchases and manage Premium access and add-ons.',
-        'Moderate content, investigate reports, prevent fraud, abuse and misuse, and enforce our Terms and Community Guidelines.',
+        'Moderate content, including automated checks on profile photos you upload before they are published, investigate reports, prevent fraud, abuse and misuse, and enforce our Terms and Community Guidelines.',
         'Respond to your support requests and communicate important service or account updates.',
         'Understand how Friends is used so we can improve features, performance and safety.',
         'Comply with applicable law and respond to lawful requests.',
@@ -88,6 +88,7 @@ export const privacyPolicy: LegalDoc = {
       bullets: [
         'Other users: the public profile information you choose to share (such as your name, photos, bio, approximate distance and interests) and content you send them.',
         'Supabase: secure cloud hosting, database and authentication services.',
+        'OpenAI: automated moderation of profile photos you upload, used only to check images against our safety rules before they are published.',
         'Paystack: payment processing for mobile money and other supported checkout methods.',
         'Google Play: Android in-app purchases and subscription billing.',
         'Google Sign-In: authentication when you choose to sign in with Google.',
@@ -370,6 +371,7 @@ export const cookieNotice: LegalDoc = {
       paragraphs: ['The app uses these providers that may store or process device data:'],
       bullets: [
         'Supabase: authentication, database and hosting.',
+        'OpenAI: automated profile photo moderation when you upload a photo.',
         'Paystack: payment processing for mobile money and other checkout methods.',
         'Google Play: Android in-app purchases and subscription management.',
         'Google Sign-In: optional Google authentication in the app.',
